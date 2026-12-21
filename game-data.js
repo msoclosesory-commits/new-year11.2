@@ -8,7 +8,7 @@ window.GAME_DATA = {
   story: "Из Менделеевска исчезла Великая Периодическая Таблица. Без неё элементы перестали узнавать друг друга, химические связи рвутся, а реакции замирают. Реши 12 заданий, верни элементы на места — и Таблица засияет, а в городе наступит Новый год.",
   startDate: "2026-12-10",
   timeZone: "Europe/Moscow",
-  assets: assets: {
+  assets: {
   "scene_day06.jpg": "scene_day08.jpg",
   "scene_day07.jpg": "scene_day09.jpg",
   "scene_day08.jpg": "scene_day12.jpg",
